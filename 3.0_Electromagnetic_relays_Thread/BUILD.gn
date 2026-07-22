@@ -1,0 +1,12 @@
+static_library("EC_Thread") {
+  sources = [
+    "Electromagnetic_relays_Thread.c",
+  ]
+
+  include_dirs = [ 
+    "//commonlibrary/utils_lite/include",
+    "//base/iothardware/peripheral/interfaces/inner_api",
+    "//device/soc/hisilicon/hi3861v100/sdk_liteos/include",
+    "//kernel/liteos_m/kal/cmsis"
+  ]
+}

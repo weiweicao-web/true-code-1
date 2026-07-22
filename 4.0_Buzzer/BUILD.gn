@@ -1,0 +1,12 @@
+static_library("Buzzer") {
+  sources = [
+    "Buzzer.c",
+  ]
+
+  include_dirs = [ 
+    "//commonlibrary/utils_lite/include",
+    "//base/iothardware/peripheral/interfaces/inner_api",
+    "//kernel/liteos_m/kal/cmsis",
+    "//device/soc/hisilicon/hi3861v100/sdk_liteos/include",
+  ]
+}
